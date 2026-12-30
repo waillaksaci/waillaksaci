@@ -10,4 +10,4 @@ I'm a final-year software engineering student in Türkiye.
 
 ## What I work with
 
-C#, PHP, Python, Java, Laravel, SQL, Git
+C#, C++, PHP, Python, Java, Laravel, SQL, Git
