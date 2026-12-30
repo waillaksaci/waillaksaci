@@ -1,6 +1,6 @@
 # Hi, I'm Wail
 
-I'm a final-year software engineering student in Türkiye, interested in AI and in software that is properly tested.
+I'm a final-year software engineering student in Türkiye.
 
 ## Projects
 
